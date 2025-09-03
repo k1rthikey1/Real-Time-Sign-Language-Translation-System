@@ -1,0 +1,11 @@
+streamlit
+opencv-python
+numpy
+keras
+tensorflow
+mediapipe
+pyttsx3
+pillow
+enchant
+cvzone
+pyenchant 
